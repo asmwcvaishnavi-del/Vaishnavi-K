@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>K Vaishnavi - Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f4f8;
+      color: #333;
+    }
+
+    header {
+      background-color: #6a1b9a;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #8e24aa;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 20px;
+      display: inline-block;
+    }
+
+    nav a:hover {
+      background-color: #ab47bc;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .project, .card {
+      background-color: white;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background-color: #6a1b9a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .btn {
+      background-color: #6a1b9a;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #4a0072;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      margin-bottom: 20px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    ul {
+      list-style: square;
+      padding-left: 20px;
+    }
+
+    h2 {
+      color: #6a1b9a;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>K Vaishnavi</h1>
+    <p>BCA Student at Arcot Sri Mahalakshmi Women's College, Villapakkam</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm K Vaishnavi, a passionate BCA student from Arcot Sri Mahalakshmi Women's College, Villapakkam. I enjoy web development, design, and continuous learning in technology.</p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+      <li>HTML, CSS & JavaScript</li>
+      <li>Basic C & Python Programming</li>
+      <li>Responsive Web Design</li>
+      <li>Teamwork & Communication</li>
+      <li>Creative Thinking</li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>My Education</h2>
+    <ul>
+      <li><strong>Arcot Sri Mahalakshmi Women's College, Villapakkam</strong>  
+        <br>Bachelor of Computer Applications (BCA) – Present</li>
+      <li><strong>Higher Secondary</strong> – Completed</li>
+      <li><strong>SSLC</strong> – Completed</li>
+    </ul>
+  </section>
+
+  <section id="hobbies">
+    <h2>My Hobbies</h2>
+    <ul>
+      <li>🎨 Drawing</li>
+      <li>🎤 Singing</li>
+      <li>💃 Dancing</li>
+      <li>📚 Learning new things</li>
+      <li>✍️ Writing</li>
+      <li>🏸 Playing (outdoor games)</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>This is the portfolio you are viewing right now! Built with HTML, CSS, and JavaScript in a single file.</p>
+      <button class="btn" onclick="alert('Opening: Portfolio Website')">View Project</button>
+    </div>
+
+    <div class="project">
+      <h3>Student Attendance System</h3>
+      <p>A basic idea for a digital attendance tracker for students and teachers.</p>
+      <button class="btn" onclick="alert('Opening: Student Attendance System')">View Project</button>
+    </div>
+
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>If you'd like to connect, send me a message below:</p>
+    <form onsubmit="handleSubmit(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 K Vaishnavi. All rights reserved.
+  </footer>
+
+  <script>
+    function handleSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+      const message = document.getElementById("message").value;
+
+      if (name && email && message) {
+        alert(`Thanks, ${name}! Your message has been sent.`);
+      } else {
+        alert("Please fill in all fields.");
+      }
+    }
+  </script>
+</body>
+</html>
